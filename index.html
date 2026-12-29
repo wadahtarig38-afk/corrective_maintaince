@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrective Maintenance – Ultrasound Virtual Lab</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/standalone.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/build/three.module.js",
+  "three/addons/": "./vendor/three/examples/jsm/"
+} }
+</script>
+</head>
+<body data-device="ultrasound" class="nav-focus">
+
+<header class="topbar">
+  <div class="nav-ctl"><button type="button" class="nav-btn" id="cmBack" hidden title="Back to Corrective Maintenance"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg><span>Back to Corrective Maintenance</span></button></div>
+  <h1>Virtual Medical Imaging Lab</h1>
+  <span class="nav-crumb">Ultrasound Lab › Practical › Ultrasound Maintenance and Care – Corrective Maintenance</span>
+</header>
+
+<div class="layout">
+
+  <main class="main">
+
+    <!-- 3D model area: the Three.js canvas is mounted here -->
+    <section class="viewer" id="viewer3d">
+      <div class="viewer-grid"></div>
+      <div class="viewer-label">
+        <strong id="viewerTitle">Select a part from the list</strong>
+        <span id="viewerHint">The 3D model will appear here</span>
+      </div>
+    </section>
+
+    <section class="panel info">
+      <h2 id="compTitle">Part Information</h2>
+      <p class="status" id="compStatus"></p>
+      <div class="info-tabs" id="infoTabs" role="tablist"></div>
+      <div class="info-body" id="infoBody"></div>
+    </section>
+
+    <section class="panel video-container">
+      <h2>Educational Video</h2>
+      <video id="player" controls></video>
+      <p class="video-msg" id="videoMsg">Select a part to view its video.</p>
+    </section>
+
+  </main>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/viewbar.js"></script>
+<script src="js/fullview3d.js"></script>
+</body>
+</html>

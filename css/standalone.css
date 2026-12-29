@@ -1,0 +1,11 @@
+/* Rules copied from the original css/nav.css (top bar buttons, breadcrumb, focused section layout). */
+.nav-btn { font: inherit; font-size: .88rem; color: var(--text); background: var(--surface-2, #1f2b37); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; min-height: 40px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; touch-action: manipulation; transition: border-color .2s, background .2s; }
+.nav-btn:hover, .nav-btn:focus-visible { border-color: var(--accent, #2fb8c4); background: var(--accent-soft, rgba(47,184,196,.14)); outline: none; }
+.nav-btn svg { width: 16px; height: 16px; }
+.nav-ctl { display: flex; gap: 8px; margin-inline-end: 12px; }
+.nav-ctl .nav-btn { padding: 6px 12px; min-height: 36px; }
+.nav-crumb { color: var(--muted); font-size: .8rem; margin-inline-start: 10px; }
+body.nav-focus .sidebar, body.nav-focus .device-tabs { display: none; }
+body.nav-focus .layout { grid-template-columns: minmax(0, 1fr); max-width: none; }
+.nav-btn[hidden] { display: none; }
+@media (max-width: 700px) { .nav-ctl .nav-btn span { display: none; } .nav-crumb { display: none; } }
